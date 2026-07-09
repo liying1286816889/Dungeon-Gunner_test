@@ -1,0 +1,21 @@
+# Unity 必须忽略的三大文件夹（这是之前失败的根本原因）
+/Library/
+/Build/
+/Temp/
+/obj/
+/UserSettings/
+
+# 打包文件
+*.zip
+*.7z
+*.rar
+
+# 你的超大字体文件（129MB，先排除它，我们后续再处理）
+/Assets/Graphics/Font/字体/我的字体.asset
+
+# 其他通用忽略
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+/Assets/Fonts/我的字体.asset

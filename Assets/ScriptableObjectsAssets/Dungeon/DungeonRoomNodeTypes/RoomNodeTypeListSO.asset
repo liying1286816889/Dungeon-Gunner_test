@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37ec81f34d0c2df45a45c059a1cf3e79, type: 3}
+  m_Name: RoomNodeTypeListSO
+  m_EditorClassIdentifier: 
+  list:
+  - {fileID: 11400000, guid: 709643002b753a8479f96b5be302070a, type: 2}
+  - {fileID: 11400000, guid: 82a020ed7066ce545b429bffcaac278e, type: 2}
+  - {fileID: 11400000, guid: 566fd5f388032a9479951be393f8a0fe, type: 2}
+  - {fileID: 11400000, guid: 16cef62fb6262b2408d5af085de541db, type: 2}
+  - {fileID: 11400000, guid: 0f44bfb3c76056549bd8ed2e1932db2c, type: 2}
+  - {fileID: 11400000, guid: f4f73ba78d366d148993d9e7d37dbd81, type: 2}
+  - {fileID: 11400000, guid: 87d3c634f14cdc14f9209fc25bee5e72, type: 2}
+  - {fileID: 11400000, guid: 0397351c20756a1478fdacf10fac41b5, type: 2}
+  - {fileID: 11400000, guid: 1437d404f52d3624fb8cee7f8cf32b3a, type: 2}
+  - {fileID: 11400000, guid: ba0d2570984d3464ba25679dac6f2952, type: 2}

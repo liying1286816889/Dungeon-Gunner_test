@@ -1,0 +1,200 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\unitycod\\Dungeon Gunner_test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{359D8391-9FAC-9DB6-D120-0F1F799E4D38}|Assembly-CSharp-Editor.csproj|d:\\unitycod\\dungeon gunner_test\\assets\\scripts\\nodegraph\\editor\\roomnodegrapheditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{359D8391-9FAC-9DB6-D120-0F1F799E4D38}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\scripts\\nodegraph\\editor\\roomnodegrapheditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D3134B0-44F1-59F7-0442-D33F73056B5C}|Assembly-CSharp.csproj|d:\\unitycod\\dungeon gunner_test\\assets\\scripts\\nodegraph\\roomnodegraphso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D3134B0-44F1-59F7-0442-D33F73056B5C}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\nodegraph\\roomnodegraphso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D3134B0-44F1-59F7-0442-D33F73056B5C}|Assembly-CSharp.csproj|D:\\unitycod\\Dungeon Gunner_test\\assets\\scripts\\nodegraph\\roomnodeso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D3134B0-44F1-59F7-0442-D33F73056B5C}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\nodegraph\\roomnodeso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D3134B0-44F1-59F7-0442-D33F73056B5C}|Assembly-CSharp.csproj|D:\\unitycod\\Dungeon Gunner_test\\assets\\scripts\\gamemanager\\gameresources.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D3134B0-44F1-59F7-0442-D33F73056B5C}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamemanager\\gameresources.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\GameManager\\Game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\GameManager\\Game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D3134B0-44F1-59F7-0442-D33F73056B5C}|Assembly-CSharp.csproj|D:\\unitycod\\Dungeon Gunner_test\\assets\\scripts\\utilities\\helperutilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D3134B0-44F1-59F7-0442-D33F73056B5C}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\utilities\\helperutilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeTypeListSO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeTypeListSO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeTypeSO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeTypeSO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeSO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeSO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeGraphSO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeGraphSO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RoomNodeGraphSO.cs",
+              "DocumentMoniker": "D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\NodeGraph\\RoomNodeGraphSO.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NodeGraph\\RoomNodeGraphSO.cs",
+              "ToolTip": "D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\NodeGraph\\RoomNodeGraphSO.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NodeGraph\\RoomNodeGraphSO.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwB4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T08:03:54.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RoomNodeSO.cs",
+              "DocumentMoniker": "D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\NodeGraph\\RoomNodeSO.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NodeGraph\\RoomNodeSO.cs",
+              "ToolTip": "D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\NodeGraph\\RoomNodeSO.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NodeGraph\\RoomNodeSO.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAkwJMAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T03:38:36.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RoomNodeGraphEditor.cs",
+              "DocumentMoniker": "D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeGraphEditor.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeGraphEditor.cs",
+              "ToolTip": "D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeGraphEditor.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeGraphEditor.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAkwBUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T02:57:48.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GameResources.cs",
+              "DocumentMoniker": "D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\GameManager\\GameResources.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameManager\\GameResources.cs",
+              "ToolTip": "D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\GameManager\\GameResources.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameManager\\GameResources.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T01:35:37.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Game.cs",
+              "DocumentMoniker": "D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\GameManager\\Game.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameManager\\Game.cs",
+              "ToolTip": "D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\GameManager\\Game.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameManager\\Game.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T01:10:10.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RoomNodeTypeListSO.cs",
+              "DocumentMoniker": "D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeTypeListSO.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeTypeListSO.cs",
+              "ToolTip": "D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeTypeListSO.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeTypeListSO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T02:39:48.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HelperUtilities.cs",
+              "DocumentMoniker": "D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\Utilities\\HelperUtilities.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Utilities\\HelperUtilities.cs",
+              "ToolTip": "D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\Utilities\\HelperUtilities.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Utilities\\HelperUtilities.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAcwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T02:30:45.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RoomNodeTypeSO.cs",
+              "DocumentMoniker": "D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeTypeSO.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeTypeSO.cs",
+              "ToolTip": "D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeTypeSO.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeTypeSO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T02:13:04.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RoomNodeSO.cs",
+              "DocumentMoniker": "D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeSO.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeSO.cs",
+              "ToolTip": "D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeSO.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeSO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T01:47:19.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RoomNodeGraphSO.cs",
+              "DocumentMoniker": "D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeGraphSO.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeGraphSO.cs",
+              "ToolTip": "D:\\unitycod\\Dungeon Gunner_test\\Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeGraphSO.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NodeGraph\\Editor\\RoomNodeGraphSO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T01:33:08.888Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 87,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
